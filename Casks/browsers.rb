@@ -3,7 +3,7 @@
 
 cask "browsers" do
   version "1.0.1"
-  sha256 "fc1ba1120af0b7090ec9e51f49bdaab64c7e1260f18510fb479c7844ac176d1e"
+  sha256 "425f90a3e38c6777a0dd5b5c2acfb80cffd7ae3beb2586a9b98dc38a8c6f0764"
 
   url "https://github.com/Browsers-software/browsers/releases/download/#{version}/browsers_mac.tar.gz"
   name "Browsers"
